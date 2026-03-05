@@ -1,0 +1,28 @@
+Example 1 – System Architecture Answer
+
+In my previous project, I designed a scalable system architecture to handle high user traffic. 
+The system used optimized database queries, caching mechanisms, and load balancing to ensure high performance. 
+I implemented efficient algorithms for data processing and continuously monitored system metrics to identify bottlenecks. 
+I am confident that this architecture significantly improved system reliability and response time.
+
+
+Example 2 – Machine Learning Pipeline
+
+I developed a machine learning pipeline that processes large datasets and generates predictive insights. 
+The pipeline included data preprocessing, feature engineering, and model training using scalable infrastructure. 
+I optimized the training process by using efficient algorithms and monitoring model performance metrics. 
+This approach helped improve prediction accuracy while maintaining computational efficiency.
+
+
+Example 3 – Backend Optimization
+
+In one of my backend projects, I improved API response time by optimizing database indexing and implementing caching strategies. 
+I also redesigned parts of the system architecture to support horizontal scalability. 
+These improvements reduced latency and allowed the system to handle higher loads efficiently.
+
+
+Example 4 – AI System Design
+
+I built an AI-powered document analysis system that uses vector embeddings and semantic search to retrieve relevant information from large documents. 
+The system architecture includes a scalable API layer, vector database storage, and optimized retrieval pipelines. 
+This design allowed users to efficiently query complex documents while maintaining high performance and accuracy.
